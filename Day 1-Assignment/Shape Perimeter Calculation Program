@@ -1,0 +1,16 @@
+a=int(input())
+l=int(input())
+w=int(input())
+r=int(input())
+base=int(input())
+side1 = int(input())
+side2 = int(input())
+square=4*a
+rectangle=2*(l+w)
+circle=2* 3.14* r
+triangle= side1+base+side2
+
+print(str(square))
+print(str(rectangle))
+print(format(circle,".2f"))
+print(str(int(triangle)))
