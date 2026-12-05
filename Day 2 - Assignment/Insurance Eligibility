@@ -1,0 +1,9 @@
+x = int(input())
+if x < 18 or x > 60:
+  print("Not Eligible")
+elif x >= 18 and x <= 30:
+  print("Premium: Rs. 5000")
+elif x <= 45:
+  print("Premium: Rs. 7000")
+else:
+    print("Premium: Rs. 10000")
