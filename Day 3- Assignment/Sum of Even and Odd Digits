@@ -1,0 +1,12 @@
+num =abs(int(input()))
+even = 0
+odd = 0
+while num > 0:
+  d = num % 10
+  if d % 2 == 0:
+    even += d
+  else:
+    odd += d
+  num = num//10
+print(f"Sum of even digits={even}")
+print(f"Sum of odd digits={odd}")
