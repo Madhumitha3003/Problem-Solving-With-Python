@@ -1,0 +1,12 @@
+amount=int(input())
+if amount>10000:
+  discount=20
+elif amount>=5000 and amount<=10000:
+  discount=10
+elif amount>=2000 and amount<=4999:
+  discount=5
+else:
+  discount=0
+discount_amount=(discount/100)*amount
+print(f"Discount Amount: {discount_amount:.2f}")
+print(f"Final Bill: {amount-discount_amount:.2f}")
