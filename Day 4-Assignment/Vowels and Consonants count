@@ -1,0 +1,17 @@
+n=input()
+count1=0
+count2=0
+for c in n:
+  if c=='a'or c=='e'or c=='i'or c=='o'or c=='u'or c=='A'or c=='E'or c=='I'or c=='O'or c=='U':
+    count1=count1+1
+  elif c in'!,':
+    continue
+  elif c ==" ":
+    continue
+  elif c.isdigit():
+    continue
+  elif not c.isalpha():
+    continue
+  else:
+    count2=count2+1
+print(f"{count1} {count2}")
