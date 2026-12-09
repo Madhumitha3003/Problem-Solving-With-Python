@@ -1,0 +1,5 @@
+n=input()
+length=len(n)
+mid=length//2
+a=length-1
+print(f"{n[0]} {n[mid]} {n[a]}")
