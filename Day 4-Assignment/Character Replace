@@ -1,0 +1,4 @@
+n=input()
+a=input()
+b=input()
+print(n.replace(a,b))
