@@ -1,0 +1,7 @@
+n=input()
+y=input()
+if n==y:
+  if len(n)== len(y):
+      print("Equal")
+else:
+      print("Not Equal")
