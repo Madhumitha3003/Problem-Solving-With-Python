@@ -1,0 +1,18 @@
+
+n = int(input())
+
+count = [0] * 10
+
+while n > 0:
+    digit = n % 10
+    count[digit] = count[digit] + 1
+    n = n // 10
+
+found = -1
+
+for i in range(9, -1, -1):
+    if count[i] > 1:
+        found = i
+        break
+
+print(found)
