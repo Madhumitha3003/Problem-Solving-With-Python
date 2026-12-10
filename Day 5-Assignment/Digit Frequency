@@ -1,0 +1,15 @@
+
+n = input()
+
+count = [0] * 10
+
+for i in n:
+    digit = int(i)
+    count[digit] += 1
+
+max_count = max(count)
+
+for i in range(10):
+    if count[i] == max_count:
+        print(i)
+        break
