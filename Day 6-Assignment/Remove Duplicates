@@ -1,0 +1,6 @@
+n=input()
+res=" "
+for ch in n:
+  if ch not in res:
+    res=res+ch
+print(res)
