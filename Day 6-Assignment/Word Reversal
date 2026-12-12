@@ -1,0 +1,4 @@
+n=input()
+lists=n.split()
+for word in lists:
+  print(word[::-1],end=" ")
