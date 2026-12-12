@@ -1,0 +1,6 @@
+n = input()
+
+if len(n) > 4:
+    print("*" * (len(n) - 4) + n[-4:])
+else:
+    print(n)
