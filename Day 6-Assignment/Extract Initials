@@ -1,0 +1,9 @@
+s = input()
+words = s.split()
+
+initials = []
+
+for word in words:
+    initials.append(word[0].upper())
+
+print(".".join(initials))
